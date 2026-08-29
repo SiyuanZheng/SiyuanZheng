@@ -8,6 +8,7 @@ I work on AI products, automation, structured reports, and Chinese metaphysics e
 
 - Website: <https://course.siyuanzheng.site/>
 - Author profile: <https://course.siyuanzheng.site/teacher>
+- Public evidence: <https://course.siyuanzheng.site/evidence>
 - LinkedIn: <https://www.linkedin.com/in/siyuan-zheng-bb325819a/>
 - Company: <https://www.mymirrorai.com/>
 - Research: <https://arxiv.org/abs/2510.23337>
@@ -18,6 +19,7 @@ I work on AI products, automation, structured reports, and Chinese metaphysics e
 - Siyuan Yixue: BaZi / Four Pillars learning, Chinese metaphysics tools, and AI MingShu reports.
 - Siyuan BaZi Method: a structured BaZi approach based on cross-school validation, classical texts, step-by-step reasoning, and critical filtering.
 - LLM + BaZi research: evaluating how language models handle Chinese metaphysics knowledge.
+- Public lecture record: Wuhan University Library "Luo Jia Open Book" lecture on BaZi and Zi Wei Dou Shu, March 23, 2019.
 
 ## GitHub accounts
 
