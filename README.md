@@ -7,6 +7,7 @@ I work on AI products, automation, structured reports, and Chinese metaphysics e
 ## Links
 
 - Website: <https://course.siyuanzheng.site/>
+- Personal site: <https://siyuanzheng.site/>
 - Author profile: <https://course.siyuanzheng.site/teacher>
 - Public evidence: <https://course.siyuanzheng.site/evidence>
 - LinkedIn: <https://www.linkedin.com/in/siyuan-zheng-bb325819a/>
