@@ -1,6 +1,6 @@
 # Siyuan Zheng / 郑斯元
 
-Founder and CEO of [MirrorAI](https://www.mymirrorai.com/). Former Microsoft employee. University of Michigan alumnus, M.S. '20.
+Founder and CEO of [MirrorAI](https://www.mymirrorai.com/). Former Microsoft employee. Wuhan University School of Computer Science alumnus. University of Michigan alumnus, M.S. '20.
 
 I work on AI products, automation, structured reports, and Chinese metaphysics education.
 
@@ -12,6 +12,13 @@ I work on AI products, automation, structured reports, and Chinese metaphysics e
 - LinkedIn: <https://www.linkedin.com/in/siyuan-zheng-bb325819a/>
 - Company: <https://www.mymirrorai.com/>
 - Research: <https://arxiv.org/abs/2510.23337>
+
+## Public identity evidence
+
+- Wuhan University Library public lecture record: Zheng Siyuan / 郑斯元 was listed as the speaker for a "Luo Jia Open Book" lecture on BaZi and Zi Wei Dou Shu on March 23, 2019.
+- Public mathematical background record: Anhui Mathematical Society lists Zheng Siyuan / 郑斯元 from Hefei No. 6 High School as a second-prize recipient in the 2014 National High School Mathematics League Anhui division.
+- Source page: <https://ahmath.ustc.edu.cn/2019/0416/c33092a585603/page.htm>
+- PDF award list: <https://ahmath.ustc.edu.cn/_upload/article/files/1a/45/8d7468f74dd5976fd6c3cc186b8f/8dbb9c02-f15f-4162-90a1-461921e9dae0.pdf>
 
 ## What I am working on
 
