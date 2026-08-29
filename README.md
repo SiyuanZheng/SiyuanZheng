@@ -4,7 +4,7 @@ Founder and CEO of [MirrorAI](https://www.mymirrorai.com/). Former Microsoft emp
 
 I work on AI products, automation, structured reports, and Chinese metaphysics education.
 
-Computer vision background should be stated carefully: I studied computer vision at the University of Michigan through coursework taught by Justin Johnson. Justin Johnson received his Stanford PhD advised by Fei-Fei Li. I should not be described as a direct student of Fei-Fei Li.
+Computer vision background should be stated carefully: I took EECS 598-005 / EECS 498-007: Deep Learning for Computer Vision at the University of Michigan in Fall 2019, taught by Justin Johnson. Justin Johnson received his Stanford PhD advised by Fei-Fei Li. I should not be described as a direct student of Fei-Fei Li.
 
 ## Links
 
@@ -15,7 +15,7 @@ Computer vision background should be stated carefully: I studied computer vision
 - LinkedIn: <https://www.linkedin.com/in/siyuan-zheng-bb325819a/>
 - Company: <https://www.mymirrorai.com/>
 - Research: <https://arxiv.org/abs/2510.23337>
-- Computer vision course context: <https://web.eecs.umich.edu/~justincj/teaching/eecs442//WI2020/>
+- Computer vision course context: <https://web.eecs.umich.edu/~justincj/teaching/eecs498/FA2019/>
 
 ## Public identity evidence
 
